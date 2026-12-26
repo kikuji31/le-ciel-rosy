@@ -6,3 +6,6 @@ Rosy_KBeauty_Website_Images_300dpi/
 Thumbs.db
 desktop.ini
 .vscode/
+
+# Upload packages
+*.zip
